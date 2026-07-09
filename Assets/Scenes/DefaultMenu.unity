@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '[Your Game Name]'
+  m_text: Little Special Maze :)
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -556,11 +556,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4f0255dd53452a247a4fecd6238f859c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideForPlatforms
-  _: '-- Tool --
-
-    Disables a game object if the game is running on a particular
-    platform.'
-  hideOnPlatforms: 11000000
 --- !u!1 &263114063
 GameObject:
   m_ObjectHideFlags: 0
@@ -2174,10 +2169,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Created By - Your Name\nWritten By - Your Name\n\nGame Template By: \nToastid
-    Waffel & MedievalApple\n(toastidwaffel.com & medievalapple.net)\n\nModels By:\nToastid
-    Waffel\nMedieval Apple\nBenjaTheMaker (Unity Asset Store)\nITHappy (Unity Asset
-    Store)\nThePolyNestLab (Unity Asset Store)\nDHILRUBA (Unity Asset Store)\n"
+  m_text: "Created By - Henry Chen \nWritten By - Henry Chen\n\nGame Template By:
+    \nToastid Waffel & MedievalApple\n(toastidwaffel.com & medievalapple.net)\n\nModels
+    By:\nToastid Waffel\nMedieval Apple\nBenjaTheMaker (Unity Asset Store)\nITHappy
+    (Unity Asset Store)\nThePolyNestLab (Unity Asset Store)\nDHILRUBA (Unity Asset
+    Store)\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
