@@ -31,12 +31,16 @@ public class DoorController : GameTrigger
         if (lockedWithKey)
         {
             stillLocked = true;
-            lockIcons.SetActive(true);
-            Material[] mat = new Material[2] { ColorManager.singleton.standardHolos[(int)keyColor], ColorManager.singleton.holoBlack };
-            foreach (Renderer rend in lockIcons.GetComponentsInChildren<Renderer>())
+            if (lockIcons != null)
             {
-                rend.materials = mat;
+                lockIcons.SetActive(true);
+                Material[] mat = new Material[2] { ColorManager.singleton.standardHolos[(int)keyColor], ColorManager.singleton.holoBlack };
+                foreach (Renderer rend in lockIcons.GetComponentsInChildren<Renderer>())
+                {
+                    rend.materials = mat;
+                }
             }
+                
         }
         
     }
@@ -50,7 +54,8 @@ public class DoorController : GameTrigger
                 if (ObjectivesManager.CheckKey(keyColor))
                 {
                     HUD.DisplayNotice("Door Unlocked");
-                    lockIcons.SetActive(false);
+                    if(lockIcons != null)
+                        lockIcons.SetActive(false);
                     stillLocked = false;
                     ActivateItems();
                 }

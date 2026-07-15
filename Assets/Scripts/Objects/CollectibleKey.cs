@@ -10,7 +10,11 @@ public class CollectibleKey : Collectible
         {
             collectibleName = keyColor.ToString() + " Key";
         }
-        GetComponentInChildren<Renderer>().material = ColorManager.singleton.standardMattes[(int)keyColor];
+        try
+        {
+            GetComponentInChildren<Renderer>().material = ColorManager.singleton.standardMattes[(int)keyColor];
+        }
+        catch { }
     }
     public override void OnCollection()
     {

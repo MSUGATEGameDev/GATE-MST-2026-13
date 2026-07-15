@@ -116,7 +116,7 @@ public class NPC : GameTrigger
     }
     private void OnDisable()
     {
-        if (Player.singleton.triggerInRange == this)
+        if (Player.singleton.triggerInRange != null && Player.singleton.triggerInRange == this)
         {
             Player.singleton.triggerInRange = null;
         }
